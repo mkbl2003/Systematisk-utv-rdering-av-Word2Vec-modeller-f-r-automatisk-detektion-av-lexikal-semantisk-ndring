@@ -5,3 +5,4 @@
 *.model.vectors.npy filter=lfs diff=lfs merge=lfs -text
 word2vec_temporal_lemma_full.model.vectors.npy filter=lfs diff=lfs merge=lfs -text
 word2vec_temporal_lemma_fullest.model filter=lfs diff=lfs merge=lfs -text
+*.kv filter=lfs diff=lfs merge=lfs -text
