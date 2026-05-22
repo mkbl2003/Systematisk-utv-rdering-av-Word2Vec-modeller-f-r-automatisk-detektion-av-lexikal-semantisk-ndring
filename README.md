@@ -1,13 +1,50 @@
 # Systematic Examination of Word2Vec Models for Automatic Detection of Lexical Semantic Change
-This repository contains all scripts and Word2Vec-models that were used in my bachelor thesis work. 
+This repository contains all scripts and Word2Vec-models that were used in my bachelor thesis work. For more details about my bachelor thesis, see my article. 
 
 ## Requirements
 To use the scripts and Word2Vec models, you will have to install _Gensim_ (Řehůřek &
 Sojka, 2010), _AdjustText_ (Flyamer et al., 2024), _Matplotlib_  (Hunter, 2007), _NLTK_ (Bird et al., 2009) and _Numpy_ (Harris et al., 2020). 
 
 ## Usage
-To train a Word2Vec model, use the following 
+To train a Word2Vec model, use the following command: 
+```bash
+python3 train_word_vec.py "input_file.txt" "output_file.txt"
+``` 
+Change the filenames as needed. If you use unlemmatised data, make sure the string "token" is in the input filename, otherwise the code will not work.
 
+To add a suffix to your targets, use the following commands in Python:
+```python
+import word_changer
+word_changer.word_changer("file_with_targets.txt", "input_file.txt", "output_file.txt", suffix="_suffix")
+```
+Change the filenames as needed. Change "_suffix" to a suffix that best suits your purposes.
+
+To generate the cosine method results for the models adjusted with word injection, use these commands in Python:
+```python
+import result_generator_composite
+result_generator_composite.main('composite_model.model')
+```
+The commands above assign the first 12 targets that did not change meaning and the next 3 that did change meaning in the target list as training set and the rest as test set. If you want to use the last 15 targets as training set and the rest as test set, use the following commands:
+```python
+import result_generator_composite
+result_generator_composite.main('composite_model.model', mode="last15")
+```
+
+To generate the top n list method results for the models adjusted with word injection, use these commands in Python:
+```python
+import result_generator_composite
+result_generator_composite.main_top_n_list('composite_model.model', n=n)
+```
+
+Change n as needed. 
+
+To generate the cosine method results for the models adjusted with Orthogonal Procrustes, use these commands in Python:
+```python
+import result_generator
+result_generator_composite('model1.model', 'model2.model')
+```
+
+The optional parameter _mode_ and top n list method result generation work in the same way in _result_generator_ as in _result_generator_composite_.
 ## References
 Bird, S., Klein, E., & Loper, E. (2010). _Natural language processing with Python: analyzing
 text with the natural language toolkit_ (Online Ausg. [1., korr. Aufl.]). O’Reilly.
