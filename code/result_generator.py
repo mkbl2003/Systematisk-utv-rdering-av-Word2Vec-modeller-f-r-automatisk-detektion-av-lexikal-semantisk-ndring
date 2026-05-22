@@ -2,7 +2,6 @@ from adjustText import adjust_text
 import numpy as np
 from gensim.models import KeyedVectors
 import matplotlib.pyplot as plt
-from sklearn.decomposition import PCA
 from sklearn.manifold import TSNE
 import re
 
