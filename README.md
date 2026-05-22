@@ -22,8 +22,7 @@ Kerkwijk, M. H., Brett, M., Haldane, A., Del Río, J. F., Wiebe, M., Peterson, P
 Oliphant, T. E. (2020). Array programming with NumPy. _Nature_, 585(7825), 357–362.
 https://doi.org/10.1038/s41586-020-2649-2
 
-Hunter, J. D. (2007). Matplotlib: A 2D graphics environment. _Computing in Science & Engine-
-ering, 9_(3), 90–95. https://doi.org/10.1109/MCSE.2007.55
+Hunter, J. D. (2007). Matplotlib: A 2D graphics environment. _Computing in Science & Engineering, 9_(3), 90–95. https://doi.org/10.1109/MCSE.2007.55
 
 Řehůřek, R., & Sojka, P. (2010). Software Framework for Topic Modelling with Large Corpora.
 _Proceedings of the LREC 2010 Workshop on New Challenges for NLP Frameworks_, 45–
