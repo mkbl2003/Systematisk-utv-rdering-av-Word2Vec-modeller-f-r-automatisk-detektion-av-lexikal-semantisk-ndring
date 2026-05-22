@@ -1,5 +1,5 @@
 # Systematic Examination of Word2Vec Models for Automatic Detection of Lexical Semantic Change
-This repository contains all scripts and Word2Vec-models that were used in my bachelor thesis work. For more details about my bachelor thesis, see "Kandidatuppsats_Marko(8).pdf". 
+This repository contains all scripts and Word2Vec-models that were used in my bachelor thesis work. For more details about my bachelor thesis, see _Kandidatuppsats_Marko(8).pdf_. 
 
 ## Requirements
 To use the scripts and Word2Vec models, you will have to install _Gensim_ (Řehůřek &
