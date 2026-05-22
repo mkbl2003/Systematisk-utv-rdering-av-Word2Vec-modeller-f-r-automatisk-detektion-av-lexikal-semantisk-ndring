@@ -44,7 +44,7 @@ import result_generator
 result_generator_composite('model1.model', 'model2.model')
 ```
 
-The optional parameter _mode_ and top n list method result generation work in the same way in _result_generator_ as in _result_generator_composite_.
+The optional parameter _mode_ and top n list function work in the same way in _result_generator_ as in _result_generator_composite_.
 ## References
 Bird, S., Klein, E., & Loper, E. (2010). _Natural language processing with Python: analyzing
 text with the natural language toolkit_ (Online Ausg. [1., korr. Aufl.]). O’Reilly.
