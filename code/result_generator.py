@@ -182,46 +182,6 @@ def main_top_n_list(model1, model2, n=5, mode="original"):
     threshold = define_threshold_top_n_list(model1, model2, n, mode)
     return evaluation_top_n_list(model1, model2, threshold, n, mode)
 
-
-def visualizer(model1, model2, targets='targets'):
-    c1 = KeyedVectors.load(model1)
-    c2 = KeyedVectors.load(model2)
-
-    if targets == 'targets':
-        targets = read_targets()
-    elif targets == 'tag_zero':
-        targets = read_tag_words()[0]
-    elif targets == 'tag_one':
-        targets = read_tag_words()[1]
-
-    filtered = [t for t in targets if t in c1.index_to_key and t in c2.index_to_key]
-
-    vectors_c1 = c1[filtered]
-    vectors_c2 = c2[filtered]
-
-    all_vectors = np.vstack([vectors_c1, vectors_c2])
-
-    pca = PCA(n_components=2)
-    result = pca.fit_transform(all_vectors)
-
-    labels = [f"{w}" for w in filtered] + [f"{w}" for w in filtered]
-    colors = ['green'] * len(filtered) + ['blue'] * len(filtered)
-
-    plt.figure(figsize=(10, 8))
-    plt.scatter(result[:, 0], result[:, 1], c=colors)
-
-    texts = []
-    for i, label in enumerate(labels):
-        texts.append(plt.text(result[i, 0], result[i, 1], label, fontsize=9))
-
-    adjust_text(texts)
-
-    plt.title("Word Embeddings Visualization - Token Models")
-    plt.xlabel("PCA Component 1")
-    plt.ylabel("PCA Component 2")
-    plt.grid()
-    plt.show()
-
 def visualizer_tsne(model1, model2, targets='targets'):
     c1 = KeyedVectors.load(model1)
     c2 = KeyedVectors.load(model2)
