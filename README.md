@@ -24,7 +24,7 @@ To generate the cosine method results for the models adjusted with word injectio
 import result_generator_composite
 result_generator_composite.main('composite_model.model')
 ```
-The commands above assign the first 12 targets that did not change meaning and the next 3 that did change meaning in the target list as training set and the rest as test set. If you want to use the last 15 targets as training set and the rest as test set, use the following commands:
+The commands above assign the first 12 targets that did not change meaning and the next 3 that did change meaning in the target list as training set and the rest as test set. If you want to use the last 15 targets as training set and the rest as test set, use the following commands instead:
 ```python
 import result_generator_composite
 result_generator_composite.main('composite_model.model', mode="last15")
