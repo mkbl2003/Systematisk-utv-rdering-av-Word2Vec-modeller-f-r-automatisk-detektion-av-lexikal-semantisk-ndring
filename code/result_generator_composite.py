@@ -2,7 +2,6 @@ from adjustText import adjust_text
 import numpy as np
 from gensim.models import KeyedVectors
 import matplotlib.pyplot as plt
-from sklearn.decomposition import PCA
 from sklearn.manifold import TSNE
 import re
 
@@ -182,45 +181,7 @@ def main_top_n_list(model1, n=5, mode="original"):
     threshold = define_threshold_top_n_list(model1, n, mode)
     return evaluation_top_n_list(model1, threshold, n, mode)
 
-
-def visualizer(model1):
-    model = KeyedVectors.load(model1)
-
-    targets = read_targets()
-
-    adjusted_targets = []
-    for t in targets:
-        w1 = f'{t}_c1'
-        w2 = f'{t}_c2'
-
-        if w1 in model.index_to_key and w2 in model.index_to_key:
-            adjusted_targets.append(w1)
-            adjusted_targets.append(w2)
-
-    word_vectors = model[adjusted_targets]
-
-    pca = PCA(n_components=2)
-    result = pca.fit_transform(word_vectors)
-
-    colors = ['green' if w.endswith('c1') else 'blue' for w in adjusted_targets]
-
-    plt.figure(figsize=(10, 8))
-    plt.scatter(result[:, 0], result[:, 1], c=colors)
-
-    texts = []
-    for i, word in enumerate(adjusted_targets):
-        texts.append(plt.text(result[i, 0], result[i, 1], word.split('_')[0], fontsize=9))
-
-    adjust_text(texts)
-
-    plt.title("Word Embeddings Visualization - Temporal Full Token Model")
-    plt.xlabel("PCA Component 1")
-    plt.ylabel("PCA Component 2")
-    plt.grid()
-    plt.show()
-
-
-def visualizer_tsne2(model1, targets='targets'):
+def visualizer_tsne(model1, targets='targets'):
     model = KeyedVectors.load(model1)
 
     if targets == 'targets':
