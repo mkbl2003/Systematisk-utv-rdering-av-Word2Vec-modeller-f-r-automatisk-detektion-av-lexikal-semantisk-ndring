@@ -38,7 +38,7 @@ if __name__ == "__main__":
     print("Start training, with nr of sentences: ", len(output_list))
     model = Word2Vec(sentences=output_list, size=100, window=3, min_count=10, workers=4)
     word_vectors = model.wv
-    word_vectors.save('word2vec_temporal_token.model')
+    word_vectors.save(output_path)
 
     print('done')
     
