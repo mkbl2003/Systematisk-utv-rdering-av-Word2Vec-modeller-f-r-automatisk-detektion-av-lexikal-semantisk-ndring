@@ -6,7 +6,7 @@ from nltk.tokenize import word_tokenize, sent_tokenize
 import sys
 
 def read_file(path):
-    if 'token' in path
+    if 'token' in path:
         with open(path, 'r', encoding='utf-8', newline='') as p:
             text = p.read()
             sentences = sent_tokenize(text)
