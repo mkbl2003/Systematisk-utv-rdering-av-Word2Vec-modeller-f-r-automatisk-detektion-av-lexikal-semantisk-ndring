@@ -6,7 +6,7 @@ To use the scripts and Word2Vec models, you will have to install _Gensim_ (≈òeh≈
 Sojka, 2010), _AdjustText_ (Flyamer et al., 2024), _Matplotlib_  (Hunter, 2007), _NLTK_ (Bird et al., 2009) and _Numpy_ (Harris et al., 2020). 
 
 ## Usage
-
+To train a Word2Vec model, use the following 
 
 ## References
 Bird, S., Klein, E., & Loper, E. (2010). _Natural language processing with Python: analyzing
