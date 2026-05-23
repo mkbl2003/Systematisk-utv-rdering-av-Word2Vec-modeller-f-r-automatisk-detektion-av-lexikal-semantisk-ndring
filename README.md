@@ -38,7 +38,7 @@ result_generator_composite.main_top_n_list('composite_model.model', n=n)
 
 The variable _n_ determines the top n words used in the top n list. Change n as needed. 
 
-To generate the cosine method results for the models adjusted with Orthogonal Procrustes, use these commands in Python:
+To generate the cosine method results for models adjusted with Orthogonal Procrustes, use these commands in Python:
 ```python
 import result_generator
 result_generator_composite.main('model1.model', 'model2.model')
