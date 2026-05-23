@@ -19,7 +19,7 @@ word_changer.word_changer("file_with_targets.txt", "input_file.txt", "output_fil
 ```
 Change the filenames as needed. Change "_suffix" to a suffix that best suits your purposes.
 
-To generate the cosine method results for the models adjusted with word injection, use these commands in Python:
+To generate the cosine method results for models adjusted with word injection, use these commands in Python:
 ```python
 import result_generator_composite
 result_generator_composite.main('composite_model.model')
