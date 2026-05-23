@@ -45,6 +45,17 @@ result_generator_composite.main('model1.model', 'model2.model')
 ```
 
 The optional parameter _mode_ and function _main_top_n_list_ work in the same way in _result_generator_ as in _result_generator_composite_.
+
+To create a visualisation of the targets in the Word2Vec models, use the following commands in Python:
+```python
+import result_generator
+result_generator.visualizer_tsne('model1.model', 'model2.model', targets='targets'
+```
+
+The _targets_ parameter determines which targets are visualized, where the default is to visualize all targets. Change the targets parameter to _tag_one_ or _tag_zero_ if you only want to visualize the targets with tag one or zero, i.e. the targets that did and did not change meaning, respectively. 
+
+The function _visualizer_tsne_ is available in result_generator as well, and works the same way as in result_generator_composite.
+
 ## References
 Bird, S., Klein, E., & Loper, E. (2010). _Natural language processing with Python: analyzing
 text with the natural language toolkit_ (Online Ausg. [1., korr. Aufl.]). O’Reilly.
