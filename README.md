@@ -49,7 +49,7 @@ The optional parameter _mode_ and function _main_top_n_list_ work in the same wa
 To create a visualisation of the targets in Word2Vec models, use the following commands in Python:
 ```python
 import result_generator
-result_generator.visualizer_tsne('model1.model', 'model2.model', targets='targets'
+result_generator.visualizer_tsne('model1.model', 'model2.model', targets='targets')
 ```
 
 The _targets_ parameter determines which targets are visualized, where the default is to visualize all targets. Change the targets parameter to _tag_one_ or _tag_zero_ if you only want to visualize the targets with tag one or zero, i.e. the targets that did and did not change meaning, respectively. 
