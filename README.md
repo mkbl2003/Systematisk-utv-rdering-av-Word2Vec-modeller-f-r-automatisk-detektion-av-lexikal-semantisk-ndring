@@ -46,7 +46,7 @@ result_generator_composite.main('model1.model', 'model2.model')
 
 The optional parameter _mode_ and function _main_top_n_list_ work in the same way in _result_generator_ as in _result_generator_composite_.
 
-To create a visualisation of the targets in the Word2Vec models, use the following commands in Python:
+To create a visualisation of the targets in Word2Vec models, use the following commands in Python:
 ```python
 import result_generator
 result_generator.visualizer_tsne('model1.model', 'model2.model', targets='targets'
