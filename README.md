@@ -30,7 +30,7 @@ import result_generator_composite
 result_generator_composite.main('composite_model.model', mode="last15")
 ```
 
-To generate the top n list method results for the models adjusted with word injection, use these commands in Python:
+To generate the top n list method results for models adjusted with word injection, use these commands in Python:
 ```python
 import result_generator_composite
 result_generator_composite.main_top_n_list('composite_model.model', n=n)
